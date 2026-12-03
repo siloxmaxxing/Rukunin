@@ -1,1 +1,11 @@
+{
+  "description": "A community management app for members and leaders to coordinate digital savings groups, track shared finances, communicate, and transparently report community investments.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
 
